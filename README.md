@@ -1,16 +1,14 @@
-## Hi there 👋
+# Good evening, I'm BlazeCosmic90
 
-<!--
-**BlazeCosmic90/BlazeCosmic90** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded systems developer · C++ & Python
 
-Here are some ideas to get you started:
+> Howdy! Writing more Bash · Frontend engineer · Java
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a embedded systems developer. Ship small, ship often. Based in Detroit, MI.
+
+**What do you work with?**
+`Go & Docker` · `Perl` · `Go` · `Python` · `Python & Flask` · `TypeScript` · `Swift`.
+
+**Any fun fact?**
+I enjoy reading other people's dotfiles.
